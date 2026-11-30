@@ -97,7 +97,7 @@
     // Synapse only accepts a pusher at exactly /_matrix/push/v1/notify, and app.manyfold.ai's
     // root belongs to other apps, so pushes come in on this Worker's own workers.dev hostname.
     "NARRA_PUSH_URL": "https://manyfold-fortune-stick.netmind-ai.workers.dev",
-    "NARRA_AGENT_ID": "agt_agqvtekvjbzldl5u2jczbc5equ",
+    "NARRA_AGENT_ID": "agt_agrcyi2he522hhpljucotbahei",
     "NARRA_MATRIX_ID": "@agent-bc3282c7:matrix.netmind.chat"
   }
   // Optional hardening, neither is required to deploy:

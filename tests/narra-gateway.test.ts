@@ -208,7 +208,7 @@ describe('wrangler.jsonc & fail-closed safety invariants', () => {
     expect(parsed.vars.BASE_PATH).toBe('/fortune-stick');
     expect(parsed.vars.NARRA_GATEWAY_ENABLED).toBe('on');
     expect(parsed.vars.NARRA_SYNC).toBe('on');
-    expect(parsed.vars.NARRA_AGENT_ID).toBe('agt_agqvtekvjbzldl5u2jczbc5equ');
+    expect(parsed.vars.NARRA_AGENT_ID).toBe('agt_agrcyi2he522hhpljucotbahei');
     expect(parsed.vars.NARRA_MATRIX_ID).toBe('@agent-bc3282c7:matrix.netmind.chat');
     // v2 (chat-native) only in the "zack test" room; every other room stays on v1.
     expect(parsed.vars.NARRA_PIPELINE).toBe('v2');

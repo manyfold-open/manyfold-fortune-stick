@@ -38,7 +38,7 @@ import type { Env } from '../types';
 import { toZhHant } from './zh-hant';
 
 export const FORTUNE_STICK_AGENT_ID = 'fortune-stick';
-export const FORTUNE_STICK_DEFAULT_AGENT_RECORD_ID = 'agt_agqvtekvjbzldl5u2jczbc5equ';
+export const FORTUNE_STICK_DEFAULT_AGENT_RECORD_ID = 'agt_agrcyi2he522hhpljucotbahei';
 export const FORTUNE_STICK_DEFAULT_MATRIX_ID = '@agent-bc3282c7:matrix.netmind.chat';
 export const FORTUNE_STICK_SITE_URL = 'https://app.manyfold.ai/fortune-stick/';
 
