@@ -31,7 +31,7 @@
 # Narra Messenger gateway runtime (keep disabled locally unless testing Narra sync).
 # NARRA_GATEWAY_ENABLED=off
 # NARRA_SYNC=off
-# NARRA_AGENT_ID=agt_agqvtekvjbzldl5u2jczbc5equ
+# NARRA_AGENT_ID=agt_agrcyi2he522hhpljucotbahei
 # NARRA_MATRIX_ID=@agent-81cb5c84:matrix.netmind.chat
 # NARRA_API_ENDPOINT=https://api.netmind.chat
 # NARRA_AGENT_TOKEN=
